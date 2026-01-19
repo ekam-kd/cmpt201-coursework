@@ -1,0 +1,20 @@
+#define _POSIX_C_SOURCE 200809L
+#include <stdio.h>
+#include <string.h>
+
+int main() {
+  printf("Please enter some text: \n");
+  char *buff = NULL;
+  char size = 0;
+  char* num_char = getline(&buff, &size, stdin);
+
+  char *saveptr;
+  char *ret = strtok_r(buff, " ", &saveptr);
+
+  free(buff);
+  //prompt user input with getline
+  //save it to a variable
+  //use strtok_r() to split it or smthn and i think it returns a pointer to an array
+  //then output the tockens
+
+}
